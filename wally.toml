@@ -1,0 +1,16 @@
+[package]
+name = "bestr/roblox-rpg"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+Knit = "sleitnick/knit@^1.7"
+Trove = "sleitnick/trove@^1.8"
+Signal = "sleitnick/signal@^2.0"
+Roact = "roblox/roact@^1.4"
+TopbarPlus = "1foreverhd/topbarplus@^3.4"
+
+[server-dependencies]
+ProfileStore = "lm-loleris/profilestore@^1.0"
+ReplicaService = "brittonfischer/replicaservice@^0.1"
